@@ -73,14 +73,17 @@ function Landing() {
               <CTA large>QUERO ME TORNAR ESPECIALISTA</CTA>
             </div>
 
-            <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border-2 border-primary bg-card/90 backdrop-blur px-5 py-3 shadow-gold">
+            <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border-2 border-primary bg-card/90 backdrop-blur px-5 py-3 shadow-gold animate-pulse-glow">
               <div className="text-left">
-                <div className="font-display text-2xl sm:text-3xl text-gradient-gold leading-none">12x R$ 47,56</div>
-                <div className="text-xs text-muted-foreground">ou <strong className="text-foreground">R$ 459,90</strong> à vista</div>
+                <div className="text-[10px] uppercase font-bold tracking-widest text-destructive flex items-center gap-1">
+                  <Flame className="h-3 w-3" /> Black Friday
+                </div>
+                <div className="font-display text-2xl sm:text-3xl text-gradient-gold leading-none">12x R$ 23,78</div>
+                <div className="text-xs text-muted-foreground">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
               </div>
               <div className="h-10 w-px bg-border" />
               <div className="text-center">
-                <div className="font-display text-xl text-primary leading-none">Oferta</div>
+                <div className="font-display text-xl text-primary leading-none">50% OFF</div>
                 <div className="text-[10px] uppercase font-bold text-success">por tempo limitado</div>
               </div>
             </div>
@@ -119,6 +122,37 @@ function Landing() {
       </section>
 
 
+
+      {/* BLACK FRIDAY */}
+      <section className="relative py-16 bg-gradient-hero grain overflow-hidden border-b border-border">
+        <div className="mx-auto max-w-4xl px-4 text-center">
+          <div className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs font-bold uppercase tracking-widest text-primary-foreground shadow-gold">
+            <Flame className="h-4 w-4" /> Black Friday — 50% OFF
+          </div>
+          <h2 className="mt-5 font-display text-4xl sm:text-5xl uppercase leading-tight">
+            Só na Black Friday: <span className="text-gradient-gold">metade do preço</span>
+          </h2>
+          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+            A formação completa em manutenção de tanque de leite com <strong className="text-foreground">50% de desconto</strong>.
+            Quando a campanha acabar, o valor volta para 12x R$ 47,56 — e a Black Friday não avisa quando termina.
+          </p>
+          <div className="mt-8 inline-flex flex-col sm:flex-row items-center gap-6 bg-card border-[3px] border-primary rounded-3xl px-8 py-6 shadow-gold animate-pulse-glow">
+            <div>
+              <div className="text-sm text-muted-foreground line-through">12x R$ 47,56</div>
+              <div className="font-display text-5xl sm:text-6xl text-gradient-gold leading-none">12x R$ 23,78</div>
+              <div className="text-muted-foreground mt-1">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
+            </div>
+            <div className="h-px sm:h-16 w-px bg-border" />
+            <div className="text-center sm:text-left">
+              <div className="font-display text-3xl text-primary leading-none">50% OFF</div>
+              <div className="text-xs uppercase font-bold text-success mt-1">economize R$ 229,95</div>
+            </div>
+          </div>
+          <div className="mt-8">
+            <CTA large>GARANTIR MEU 50% OFF</CTA>
+          </div>
+        </div>
+      </section>
 
       {/* SOCIAL PROOF BAR */}
       <section className="border-y border-border bg-card/50">
@@ -282,13 +316,19 @@ function Landing() {
           <div className="bg-card border-[3px] border-primary rounded-3xl p-8 sm:p-12 shadow-gold animate-pulse-glow relative overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-gold animate-shimmer opacity-60" style={{ backgroundSize: '200% 100%' }} />
             <div className="text-center">
-              <span className="text-primary uppercase text-xs font-bold tracking-widest">Inscrição Aberta</span>
+              <span className="text-destructive uppercase text-xs font-bold tracking-widest flex items-center justify-center gap-2">
+                <Flame className="h-4 w-4" /> Black Friday — 50% OFF
+              </span>
               <h2 className="font-display text-4xl sm:text-5xl uppercase mt-3">Manutenção em Tanque de Leite</h2>
 
               <div className="mt-8 flex flex-col items-center gap-2">
                 <div className="font-display text-2xl">por apenas</div>
-                <div className="font-display text-7xl sm:text-8xl text-gradient-gold leading-none">12x R$ 47,56</div>
-                <div className="text-muted-foreground text-lg">ou <strong className="text-foreground">R$ 459,90</strong> à vista</div>
+                <div className="text-lg text-muted-foreground line-through">12x R$ 47,56 · R$ 459,90 à vista</div>
+                <div className="font-display text-7xl sm:text-8xl text-gradient-gold leading-none">12x R$ 23,78</div>
+                <div className="text-muted-foreground text-lg">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
+                <div className="mt-2 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-gold">
+                  <Flame className="h-3.5 w-3.5" /> Economize R$ 229,95 — só na Black Friday
+                </div>
               </div>
 
               <div className="mt-8 grid sm:grid-cols-2 gap-3 text-left max-w-md mx-auto">
@@ -361,13 +401,13 @@ function Landing() {
         <div className="mx-auto max-w-3xl px-4">
           <Clock className="h-12 w-12 text-primary mx-auto" />
           <h2 className="font-display text-4xl sm:text-5xl uppercase mt-4">
-            Enquanto você decide, <span className="text-gradient-gold">outro técnico atende a fazenda</span>
+            A Black Friday acaba, <span className="text-gradient-gold">o preço volta</span>
           </h2>
           <p className="text-muted-foreground mt-6 text-lg">
-            O agro não espera. Aprenda hoje a profissão que paga bem amanhã.
+            Hoje você entra com 50% OFF. Depois da campanha, volta para 12x R$ 47,56. Garanta agora.
           </p>
           <div className="mt-8">
-            <CTA large>COMEÇAR AGORA POR 12X R$ 47,56</CTA>
+            <CTA large>COMEÇAR AGORA POR 12X R$ 23,78</CTA>
           </div>
         </div>
       </section>
