@@ -401,10 +401,10 @@ function Landing() {
         <div className="mx-auto max-w-3xl px-4">
           <Clock className="h-12 w-12 text-primary mx-auto" />
           <h2 className="font-display text-4xl sm:text-5xl uppercase mt-4">
-            Enquanto você decide, <span className="text-gradient-gold">outro técnico atende a fazenda</span>
+            A Black Friday acaba, <span className="text-gradient-gold">o preço volta</span>
           </h2>
           <p className="text-muted-foreground mt-6 text-lg">
-            O agro não espera. Aprenda hoje a profissão que paga bem amanhã.
+            Hoje você entra com 50% OFF. Depois da campanha, volta para 12x R$ 47,56. Garanta agora.
           </p>
           <div className="mt-8">
             <CTA large>COMEÇAR AGORA POR 12X R$ 23,78</CTA>
