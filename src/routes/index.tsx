@@ -10,10 +10,12 @@ import heroTank from "@/assets/hero-tank.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Curso Manutenção em Tanque de Leite — Vire Especialista e Lucre no Agro" },
-      { name: "description", content: "Aprenda manutenção em tanque de leite 100% online. Aulas práticas, certificado e suporte. Ganhe a partir de R$300 por chamado no campo." },
-      { property: "og:title", content: "Curso Manutenção em Tanque de Leite — 100% Online" },
-      { property: "og:description", content: "Domine a manutenção de tanques de resfriamento e atenda fazendas com serviço de alto valor. Acesso imediato." },
+      { title: "Curso de Tanque de Leite com 50% OFF | R&E Cursos" },
+      { name: "description", content: "Oferta especial de fim de ano: 12x de R$ 23,78 ou R$ 229,95 à vista. Aprenda manutenção 100% online e comece a atender fazendas." },
+      { property: "og:title", content: "Curso de Tanque de Leite com 50% OFF | R&E Cursos" },
+      { property: "og:description", content: "Garanta a oferta especial de fim de ano e aprenda uma profissão valorizada no agro. Acesso imediato e certificado." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Landing,
@@ -49,7 +51,7 @@ function Landing() {
             <span className="font-display text-xl tracking-wide">R&amp;E <span className="text-primary">CURSOS</span></span>
           </div>
           <a href={CHECKOUT} className="hidden sm:inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-sm font-bold text-primary-foreground hover:brightness-110">
-            Quero Entrar <ArrowRight className="h-4 w-4" />
+            Quero 50% OFF <ArrowRight className="h-4 w-4" />
           </a>
         </div>
       </header>
@@ -58,8 +60,8 @@ function Landing() {
       <section className="relative pt-28 pb-20 bg-gradient-hero grain overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 grid lg:grid-cols-2 gap-12 items-center">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold text-primary uppercase tracking-wider">
-              <Flame className="h-3.5 w-3.5" /> Profissão em alta no agro
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary bg-primary/15 px-4 py-1.5 text-xs font-bold text-primary uppercase tracking-wider shadow-gold">
+              <Flame className="h-3.5 w-3.5" /> Oferta especial de fim de ano · 50% OFF
             </div>
             <h1 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.95] uppercase">
               Vire o técnico que <span className="text-gradient-gold">salva fazendas</span> de prejuízo
@@ -70,21 +72,22 @@ function Landing() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <CTA large>QUERO ME TORNAR ESPECIALISTA</CTA>
+              <CTA large>GARANTIR MEU DESCONTO DE 50%</CTA>
             </div>
 
-            <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border-2 border-primary bg-card/90 backdrop-blur px-5 py-3 shadow-gold animate-pulse-glow">
+            <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border-2 border-primary bg-card/90 backdrop-blur px-5 py-4 shadow-gold animate-pulse-glow">
               <div className="text-left">
                 <div className="text-[10px] uppercase font-bold tracking-widest text-primary flex items-center gap-1">
-                  <Flame className="h-3 w-3" /> Investimento
+                  <Flame className="h-3 w-3" /> Oferta especial de fim de ano
                 </div>
-                <div className="font-display text-2xl sm:text-3xl text-gradient-gold leading-none">12x R$ 47,56</div>
-                <div className="text-xs text-muted-foreground">ou <strong className="text-foreground">R$ 459,90</strong> à vista</div>
+                <div className="mt-1 text-xs text-muted-foreground">de <span className="line-through">12x R$ 47,56</span> por</div>
+                <div className="font-display text-3xl sm:text-4xl text-gradient-gold leading-none">12x R$ 23,78</div>
+                <div className="mt-1 text-xs text-muted-foreground">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
               </div>
-              <div className="h-10 w-px bg-border" />
+              <div className="h-14 w-px bg-border" />
               <div className="text-center">
-                <div className="font-display text-xl text-primary leading-none">1 chamado</div>
-                <div className="text-[10px] uppercase font-bold text-success">já paga o curso</div>
+                <div className="font-display text-2xl text-primary leading-none">50% OFF</div>
+                <div className="mt-1 text-[10px] uppercase font-bold text-success">para começar hoje</div>
               </div>
             </div>
 
@@ -123,33 +126,34 @@ function Landing() {
 
 
 
-      {/* OFERTA QUE SE PAGA */}
+      {/* OFERTA ESPECIAL DE FIM DE ANO */}
       <section className="relative py-16 bg-gradient-hero grain overflow-hidden border-b border-border">
         <div className="mx-auto max-w-4xl px-4 text-center">
           <div className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs font-bold uppercase tracking-widest text-primary-foreground shadow-gold">
-            <Flame className="h-4 w-4" /> O curso que se paga no primeiro serviço
+            <Flame className="h-4 w-4" /> Oferta especial de fim de ano
           </div>
           <h2 className="mt-5 font-display text-4xl sm:text-5xl uppercase leading-tight">
-            Um atendimento cobre o curso. <span className="text-gradient-gold">O resto é lucro seu</span>
+            Entre no próximo ano <span className="text-gradient-gold">pronto para lucrar no campo</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Fazendas da sua região continuam perdendo leite e pagando caro por técnico.
-            <strong className="text-foreground"> Você aprende, entra em campo e recebe o valor do curso de volta no primeiro chamado.</strong>
+            Não deixe para começar depois. Garanta agora sua formação pela metade do preço e dê o primeiro passo para atender fazendas que precisam de um especialista.
+            <strong className="text-foreground"> Um único chamado pode pagar todo o seu investimento.</strong>
           </p>
           <div className="mt-8 inline-flex flex-col sm:flex-row items-center gap-6 bg-card border-[3px] border-primary rounded-3xl px-8 py-6 shadow-gold animate-pulse-glow">
             <div>
-              <div className="text-sm text-muted-foreground">a partir de</div>
-              <div className="font-display text-5xl sm:text-6xl text-gradient-gold leading-none">12x R$ 47,56</div>
-              <div className="text-muted-foreground mt-1">ou <strong className="text-foreground">R$ 459,90</strong> à vista</div>
+              <div className="text-sm text-muted-foreground">de <span className="line-through">12x R$ 47,56</span> por</div>
+              <div className="font-display text-5xl sm:text-6xl text-gradient-gold leading-none">12x R$ 23,78</div>
+              <div className="text-muted-foreground mt-1">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
             </div>
             <div className="h-px sm:h-16 w-px bg-border" />
             <div className="text-center sm:text-left">
-              <div className="font-display text-3xl text-primary leading-none">R$ 300+</div>
-              <div className="text-xs uppercase font-bold text-success mt-1">por chamado médio</div>
+              <div className="font-display text-4xl text-primary leading-none">50% OFF</div>
+              <div className="text-xs uppercase font-bold text-success mt-1">Economize R$ 229,95</div>
             </div>
           </div>
           <div className="mt-8">
-            <CTA large>QUERO COMEÇAR AGORA</CTA>
+            <CTA large>QUERO APROVEITAR A OFERTA</CTA>
+            <p className="mt-4 text-sm text-muted-foreground">Acesso imediato · Certificado · 7 dias de garantia</p>
           </div>
         </div>
       </section>
@@ -316,17 +320,17 @@ function Landing() {
           <div className="bg-card border-[3px] border-primary rounded-3xl p-8 sm:p-12 shadow-gold animate-pulse-glow relative overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-gold animate-shimmer opacity-60" style={{ backgroundSize: '200% 100%' }} />
             <div className="text-center">
-              <span className="text-destructive uppercase text-xs font-bold tracking-widest flex items-center justify-center gap-2">
-                <Flame className="h-4 w-4" /> Matrículas abertas · Acesso imediato
+              <span className="text-primary uppercase text-xs font-bold tracking-widest flex items-center justify-center gap-2">
+                <Flame className="h-4 w-4" /> Oferta especial de fim de ano · 50% OFF
               </span>
               <h2 className="font-display text-4xl sm:text-5xl uppercase mt-3">Manutenção em Tanque de Leite</h2>
 
               <div className="mt-8 flex flex-col items-center gap-2">
-                <div className="font-display text-2xl">investimento total de</div>
-                <div className="font-display text-7xl sm:text-8xl text-gradient-gold leading-none">12x R$ 47,56</div>
-                <div className="text-muted-foreground text-lg">ou <strong className="text-foreground">R$ 459,90</strong> à vista</div>
+                <div className="font-display text-2xl">de <span className="text-muted-foreground line-through">12x R$ 47,56</span> por apenas</div>
+                <div className="font-display text-6xl sm:text-8xl text-gradient-gold leading-none">12x R$ 23,78</div>
+                <div className="text-muted-foreground text-lg">ou <strong className="text-foreground">R$ 229,95</strong> à vista</div>
                 <div className="mt-2 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-gold">
-                  <Flame className="h-3.5 w-3.5" /> Um atendimento médio paga o curso inteiro
+                  <Flame className="h-3.5 w-3.5" /> Economize R$ 229,95 e comece hoje
                 </div>
               </div>
 
@@ -345,7 +349,7 @@ function Landing() {
               </div>
 
               <div className="mt-10">
-                <CTA large>QUERO COMEÇAR AGORA</CTA>
+                <CTA large>GARANTIR MINHA VAGA COM 50% OFF</CTA>
                 <p className="text-xs text-muted-foreground mt-4 flex items-center justify-center gap-2">
                   <Lock className="h-3 w-3" /> Pagamento 100% seguro via Hotmart
                 </p>
@@ -400,14 +404,14 @@ function Landing() {
         <div className="mx-auto max-w-3xl px-4">
           <Clock className="h-12 w-12 text-primary mx-auto" />
           <h2 className="font-display text-4xl sm:text-5xl uppercase mt-4">
-            Cada semana parado é <span className="text-gradient-gold">dinheiro na mesa</span>
+            Faça desta oferta <span className="text-gradient-gold">seu melhor investimento do ano</span>
           </h2>
           <p className="text-muted-foreground mt-6 text-lg">
-            São 12x de R$ 47,56 para aprender um ofício que cobra R$ 300+ por chamado.
-            Comece hoje e ainda esta semana você pode estar em campo cobrando.
+            Por 12x de R$ 23,78, você aprende um ofício que pode render R$ 300+ por chamado.
+            Garanta seus 50% de desconto e comece agora a construir uma nova fonte de renda.
           </p>
           <div className="mt-8">
-            <CTA large>COMEÇAR AGORA POR 12X R$ 47,56</CTA>
+            <CTA large>FECHAR MINHA INSCRIÇÃO COM 50% OFF</CTA>
           </div>
         </div>
       </section>
